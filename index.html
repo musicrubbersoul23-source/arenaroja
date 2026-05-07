@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hielo Collection | Arena Roja</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ice-blue: #f0f8ff;
+            --gold: #d4af37;
+            --dark-gold: #b8860b;
+            --deep-blue: #0a192f;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ice-blue);
+            color: var(--deep-blue);
+            scroll-behavior: smooth;
+        }
+        h1, h2, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(240, 248, 255, 0.7), rgba(240, 248, 255, 0.4)), 
+                        url('https://images.unsplash.com/photo-1515516089376-88db1e26e9c0?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .gold-button {
+            background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+            transition: all 0.3s ease;
+        }
+        .gold-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(212, 175, 55, 0.4);
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .countdown-item {
+            background: var(--deep-blue);
+            color: white;
+            min-width: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero-gradient min-h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <span class="uppercase tracking-widest text-sm mb-4 block font-semibold text-gray-600">Presentamos la Nueva Era de Arena Roja</span>
+            <h1 class="text-5xl md:text-7xl mb-6 text-gray-900">Hielo Collection</h1>
+            <p class="text-xl md:text-2xl mb-8 italic text-gray-700">"Donde el oro se funde con el frío eterno"</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="#registro" class="gold-button text-white px-8 py-4 rounded-full font-bold uppercase tracking-wider">Solicitar Invitación</a>
+                <p class="text-sm font-semibold border-l-2 border-gold pl-4 text-left">
+                    3 DE JUNIO, 2026<br>
+                    La Venta del Pinar, Madrid
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contador Regresivo -->
+    <section class="py-12 bg-white border-y border-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-sm uppercase tracking-widest mb-6 font-bold text-gray-400">Faltan para el gran día</h3>
+            <div id="countdown" class="flex justify-center gap-4">
+                <div class="countdown-item p-4 rounded-lg">
+                    <span id="days" class="text-3xl font-bold">00</span>
+                    <p class="text-xs uppercase">Días</p>
+                </div>
+                <div class="countdown-item p-4 rounded-lg">
+                    <span id="hours" class="text-3xl font-bold">00</span>
+                    <p class="text-xs uppercase">Horas</p>
+                </div>
+                <div class="countdown-item p-4 rounded-lg">
+                    <span id="minutes" class="text-3xl font-bold">00</span>
+                    <p class="text-xs uppercase">Min</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concepto Creativo -->
+    <section class="py-20 container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&q=80&w=800" alt="Joyas de la colección Hielo" class="rounded-lg shadow-2xl border-4 border-white">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl mb-6">El Concepto: Oro en Hielo</h2>
+                <p class="text-lg leading-relaxed text-gray-600 mb-6">
+                    Arena Roja redefine la joyería premium con piezas de grosor imponente y elegancia gélida. La **Hielo Collection** nace del contraste entre la calidez del oro de 18k y la estructura minimalista de los tonos fríos.
+                </p>
+                <div class="h-1 w-20 bg-gold mb-6"></div>
+                <p class="font-serif italic text-xl">"Piezas gruesas, modernas y eternas."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Actividades -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl text-center mb-16">Experiencias del Evento</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Trivial -->
+                <div class="card-glass p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="font-bold mb-2">Trivial de Joyería</h3>
+                    <p class="text-sm text-gray-500">Demuestra tus conocimientos en nuestra dinámica de grupo exclusiva.</p>
+                </div>
+                <!-- Diseño -->
+                <div class="card-glass p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">✍️</div>
+                    <h3 class="font-bold mb-2">Boceto Digital</h3>
+                    <p class="text-sm text-gray-500">Crea tu joya ideal en tiempo real con nuestros diseñadores.</p>
+                </div>
+                <!-- Piercing -->
+                <div class="card-glass p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">✨</div>
+                    <h3 class="font-bold mb-2">Piercing Studio</h3>
+                    <p class="text-sm text-gray-500">Experiencia de perforación en vivo con profesionales del sector.</p>
+                </div>
+                <!-- Vending -->
+                <div class="card-glass p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">🎰</div>
+                    <h3 class="font-bold mb-2">Vending Machine</h3>
+                    <p class="text-sm text-gray-500">Escanea tu QR y gana premios directos de la nueva colección.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Registro -->
+    <section id="registro" class="py-20 bg-white">
+        <div class="max-w-2xl mx-auto px-4 bg-ice-blue p-10 rounded-3xl border border-blue-100 shadow-sm">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl mb-2">Solicitar Acceso VIP</h2>
+                <p class="text-gray-500 text-sm">Plazas limitadas para influencers y prensa especializada.</p>
+            </div>
+            <form id="inviteForm" class="space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Nombre completo" class="w-full p-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-gold" required>
+                    <input type="text" placeholder="@Usuario Instagram" class="w-full p-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-gold" required>
+                </div>
+                <input type="email" placeholder="Correo electrónico corporativo" class="w-full p-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-gold" required>
+                <textarea placeholder="¿Por qué quieres asistir al lanzamiento?" rows="4" class="w-full p-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-gold"></textarea>
+                <button type="submit" class="w-full gold-button text-white py-4 rounded-xl font-bold uppercase tracking-widest mt-4">
+                    Enviar Solicitud
+                </button>
+            </form>
+            <div id="successMsg" class="hidden text-center mt-6 p-4 bg-green-50 text-green-700 rounded-lg">
+                ¡Solicitud enviada! Revisaremos tu perfil y te contactaremos pronto.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-gray-400 text-xs">
+        <p>&copy; 2026 ARENA ROJA - HIELO COLLECTION. MADRID.</p>
+    </footer>
+
+    <script>
+        // Lógica del Contador para el 3 de Junio de 2026
+        const targetDate = new Date("June 3, 2026 00:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+
+            document.getElementById("days").innerText = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Lógica del Formulario
+        document.getElementById("inviteForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            this.classList.add("hidden");
+            document.getElementById("successMsg").classList.remove("hidden");
+        });
+    </script>
+</body>
+</html>
